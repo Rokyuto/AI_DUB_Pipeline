@@ -1,0 +1,840 @@
+SPEAKER_02 : yes
+SPEAKER_02 : But...
+SPEAKER_02 : I believe in aliens
+SPEAKER_02 : Or was kidnapped?
+SPEAKER_03 : I also believe in ghosts
+SPEAKER_02 : Because I was cursed
+SPEAKER_02 : So what will we do from now on?
+SPEAKER_02 : and
+SPEAKER_00 : Thank you for the meal
+SPEAKER_02 : I will
+SPEAKER_00 : yes
+SPEAKER_02 : a
+SPEAKER_02 : If you don't use your psychic powers to keep the curse in check, it will go out of control, and you've lost everything, including your Uchiha uniform, wallet, and smartphone.
+SPEAKER_00 : How can I break this curse?
+SPEAKER_02 : The only way to deal with that is to defeat Turbo Granny, she's the source of the curse.
+SPEAKER_00 : I see
+SPEAKER_01 : Well, I'll be off for a bit.
+SPEAKER_01 : Yeah.
+SPEAKER_01 : from now?
+SPEAKER_00 :  I wonder where you are again, Mesut? Where are you?
+SPEAKER_01 :  Oh Selin.
+SPEAKER_01 :  What's up?
+SPEAKER_01 :  Welcome.
+SPEAKER_00 :  Are you kidding me? What's wrong with you?
+SPEAKER_01 :  What's wrong with me?
+SPEAKER_01 :  Are you nervous?
+SPEAKER_00 :  I called you a thousand times, where are you?
+SPEAKER_01 :  I'm here. What happened?
+SPEAKER_00 :  Either his hand became blind.
+SPEAKER_00 :  We had a hearing today.
+SPEAKER_01 :  Oh, damn it! Was that today?
+SPEAKER_01 :  How did it go?
+SPEAKER_00 :  Is it going to be like this, Mesut?
+SPEAKER_00 :  "If you don't show up to the hearing, will we not leave like this? Are you going to run away from this like a child?"
+SPEAKER_01 :  No, why run away? It must be love!
+SPEAKER_01 :  The weather was fresh.
+SPEAKER_01 :  I decided to go out and sunbathe.
+SPEAKER_01 :  He hung up when you came, though...
+SPEAKER_01 :  I just bought it. I lost track of time.
+SPEAKER_01 :  Öğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğ ğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğ
+SPEAKER_01 :  I wonder where you are, Mesut again? Where are you?
+SPEAKER_00 :  And Selin.
+SPEAKER_00 :  What's up?
+SPEAKER_00 :  Welcome.
+SPEAKER_01 :  Are you kidding me? What's wrong with you?
+SPEAKER_00 :  What's wrong with me?
+SPEAKER_00 :  Are you nervous?
+SPEAKER_01 :  I called you a thousand times, where are you?
+SPEAKER_00 :  I'm here. What happened?
+SPEAKER_01 :  Either his hand became blind.
+SPEAKER_01 :  We had a hearing today.
+SPEAKER_00 :  Oh, damn it! Was that today?
+SPEAKER_00 :  How did it go? Is it like this?
+SPEAKER_01 :  Mesut.
+SPEAKER_01 :  "If you don't show up to the hearing, will we not leave like this? Are you going to run away from this like a child?"
+SPEAKER_00 :  No, why run away? It's love!
+SPEAKER_00 :  The weather was fresh.
+SPEAKER_00 :  I decided to go out and sunbathe.
+SPEAKER_00 :  He hung up when you came, though...
+SPEAKER_00 :  I just bought it. I lost track of time.
+SPEAKER_00 :  Uuuuh.
+SPEAKER_01 :  You're lost in thought, huh?
+SPEAKER_00 :  I swear, it is.
+SPEAKER_01 :  You got messed up while sunbathing, right?
+SPEAKER_00 :  Hey man, when you see such a beauty, you get vitamin D and such, you know these things.
+SPEAKER_01 :  Vitamin D.
+SPEAKER_01 :  Child!
+SPEAKER_01 :  Sun, okay.
+SPEAKER_01 :  Very good.
+SPEAKER_00 :  Yes darling.
+SPEAKER_00 :  I mean, she's a girl, but she's not running away or anything.
+SPEAKER_01 :  Of course, I took your sin, didn't I?
+SPEAKER_01 :  TRUE!
+SPEAKER_00 :  Of course my dear, I hope you are alright.
+SPEAKER_01 :  Or
+SPEAKER_01 :  It is vitamin D, after all.
+SPEAKER_00 :  What are you doing?
+SPEAKER_01 :  I'm going to sunbathe too.
+SPEAKER_01 :  I need vitamins too. After all, every time you say sun... What are you doing? It's not coming out! Stop, stop, stop!
+SPEAKER_00 :  What are you doing? Wait, wait, wait. Wait a minute. Wait a minute, I won't lose my sun.
+SPEAKER_01 :  Stop! Part! Stop! Wait a minute! Wait a minute, I don't want to miss the sun! Part! Part! Stop! Oh my God! Okay!
+SPEAKER_00 :  Girl, stop, oh my God, okay, are you crazy? Burak, don't touch me, take your hand away. Don't yell, okay, go inside.
+SPEAKER_01 :  Burak, don't touch, don't touch, take your hand away.
+SPEAKER_01 :  Okay, take your hand away.
+SPEAKER_01 :  Okay, stop touching me! I didn't say anything!
+SPEAKER_00 :  Don't touch! I'm passing, do it! Okay! Go on! Pass! Oh my God!
+SPEAKER_01 :  Don't touch! Don't touch me!
+SPEAKER_00 :  Don't shout!
+SPEAKER_00 :  Ya dur!
+SPEAKER_00 :  Sorry.
+SPEAKER_01 :  The more you wait, the more you will regret it.
+SPEAKER_00 :  What democracy? What regret?
+SPEAKER_01 :  Is this what you did today...
+SPEAKER_00 :  Yes, what is it that I do?
+SPEAKER_01 :  What's wrong?
+SPEAKER_01 :  Well, you ran away!
+SPEAKER_01 :  You left me there like that in the court.
+SPEAKER_00 :  If I came, you would leave me.
+SPEAKER_01 :  Didn't you deserve it?
+SPEAKER_01 :  You deserved it all the way, didn't you?
+SPEAKER_00 :  Oh no, no, no. No, no, nothing, no. Don't touch, don't touch! Nothing!
+SPEAKER_01 :  Don't touch, don't touch, don't touch!
+SPEAKER_00 :  Lassi, all of me.
+SPEAKER_00 :  You are so beautiful.
+SPEAKER_01 :  May God damn you.
+SPEAKER_00 :  I wonder where you are, Mesut again? Where are you?
+SPEAKER_01 :  Oh Selin.
+SPEAKER_01 :  What's up?
+SPEAKER_01 :  Welcome.
+SPEAKER_00 :  Are you kidding me? What's wrong with you?
+SPEAKER_01 :  What's wrong with me?
+SPEAKER_01 :  Are you nervous?
+SPEAKER_00 :  I called you a thousand times, where are you?
+SPEAKER_01 :  I'm here. What happened?
+SPEAKER_00 :  Either his hand became blind.
+SPEAKER_00 :  We had a hearing today!
+SPEAKER_01 :  Oh, damn it! Was that today?
+SPEAKER_01 :  How did it go?
+SPEAKER_00 :  Is it going to be like this, Mesut?
+SPEAKER_00 :  "If you don't show up to the hearing, will we not leave like this? Are you going to run away from this like a child?"
+SPEAKER_01 :  No, why should she run away? It's love.
+SPEAKER_01 :  The weather was fresh.
+SPEAKER_01 :  I decided to go out and sunbathe.
+SPEAKER_01 :  He hung up when you came, though...
+SPEAKER_01 :  I just bought it. I lost track of time.
+SPEAKER_01 :  Öğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğ ğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğ
+SPEAKER_01 :  I wonder where you are, Mesut again? Where are you?
+SPEAKER_00 :  Oh Selin.
+SPEAKER_00 :  What's up?
+SPEAKER_00 :  Welcome.
+SPEAKER_01 :  Are you kidding me? What's wrong with you?
+SPEAKER_00 :  What's wrong with me?
+SPEAKER_00 :  Are you nervous?
+SPEAKER_01 :  I called you a thousand times, where are you?
+SPEAKER_00 :  I'm here. What happened?
+SPEAKER_01 :  Either his hand became blind.
+SPEAKER_01 :  We had a hearing today.
+SPEAKER_00 :  Oh, damn it! Was that today?
+SPEAKER_00 :  How did it go? Is it like this?
+SPEAKER_01 :  Mesut.
+SPEAKER_01 :  "If you don't show up to the hearing, will we not be separated like this? Are you going to run away from this like a child?"
+SPEAKER_00 :  No, why should she run away? It's love.
+SPEAKER_00 :  The weather was fresh.
+SPEAKER_00 :  I decided to go out and sunbathe.
+SPEAKER_00 :  He hung up when you came, though...
+SPEAKER_00 :  I was lost in thought. I didn't realize how time passed.
+SPEAKER_00 :  Uuuuh.
+SPEAKER_01 :  You're lost in thought, huh?
+SPEAKER_00 :  I swear, it is.
+SPEAKER_01 :  You got messed up while sunbathing, right?
+SPEAKER_00 :  Hey man, when you see such a beauty, you get vitamin D and such, you know these things.
+SPEAKER_01 :  Vitamin D.
+SPEAKER_01 :  Many
+SPEAKER_01 :  Sun, okay.
+SPEAKER_01 :  Very good.
+SPEAKER_00 :  Yes darling.
+SPEAKER_00 :  I mean, she's a girl, but she's not running away or anything.
+SPEAKER_01 :  Of course, I took your sin, didn't I?
+SPEAKER_01 :  TRUE!
+SPEAKER_00 :  Of course my dear, I hope you are alright.
+SPEAKER_01 :  Or
+SPEAKER_01 :  It is vitamin D, after all.
+SPEAKER_00 :  What are you doing?
+SPEAKER_01 :  I'm going to sunbathe too.
+SPEAKER_01 :  I need vitamins too. After all, every time you say sun... What are you doing? It won't come out. Wait, wait, wait.
+SPEAKER_00 :  What are you doing? It's not coming out. Wait, wait, wait. Wait a minute. Wait a minute, I'm going to break my sun.
+SPEAKER_01 :  Wait! Part! Wait a minute! Wait a minute, I don't want to miss the sun! Part! Part! Part! For God's sake!
+SPEAKER_00 :  Girl, stop, oh my God, okay, are you crazy? Burak, don't touch me, take your hand away. Don't yell, okay, go inside.
+SPEAKER_01 :  Burak, don't touch, don't touch, take your hand away.
+SPEAKER_01 :  Okay, take your hand away.
+SPEAKER_01 :  Okay, stop, don't touch! I didn't say anything!
+SPEAKER_00 :  Don't touch! I'll get to work, okay! Go on! Go! Oh my God!
+SPEAKER_01 :  Don't touch. Will he scream? Don't touch me.
+SPEAKER_00 :  Don't shout!
+SPEAKER_00 :  Ya dur!
+SPEAKER_00 :  Its?
+SPEAKER_01 :  The more you wait, the more you will regret it.
+SPEAKER_00 :  What democracy? What regret?
+SPEAKER_01 :  Is this what you did today...
+SPEAKER_00 :  Yes, what is it that I do?
+SPEAKER_01 :  What's wrong?
+SPEAKER_01 :  Well, you ran away!
+SPEAKER_01 :  You left me there like that in the court.
+SPEAKER_00 :  If I came, you would leave me.
+SPEAKER_01 :  Didn't you deserve it?
+SPEAKER_01 :  You deserved it all the way, didn't you?
+SPEAKER_00 :  Oh no, no, no. No, no, nothing, no. Don't touch, don't touch! Nothing!
+SPEAKER_01 :  Don't touch, don't touch, don't touch.
+SPEAKER_00 :  Lassi, all of me.
+SPEAKER_00 :  You are so beautiful.
+SPEAKER_01 :  May God damn you.
+SPEAKER_01 :  I wonder where you are, Mesut again? Where are you?
+SPEAKER_00 :  Oh Selin.
+SPEAKER_00 :  What's up?
+SPEAKER_00 :  Welcome.
+SPEAKER_01 :  Are you kidding me? What's wrong with you?
+SPEAKER_00 :  What's wrong with me?
+SPEAKER_00 :  Are you nervous?
+SPEAKER_01 :  I called you a thousand times, where are you?
+SPEAKER_00 :  I'm here. What happened?
+SPEAKER_01 :  Either his hand became blind.
+SPEAKER_01 :  We had a hearing today!
+SPEAKER_00 :  Oh, damn it! Was that today?
+SPEAKER_00 :  How did it go? Is it like this?
+SPEAKER_01 :  Mesut.
+SPEAKER_01 :  "If you don't show up to the hearing, will we not leave like this? Are you going to run away from this like a child?"
+SPEAKER_00 :  No, why run away? It's love!
+SPEAKER_00 :  The weather was fresh.
+SPEAKER_00 :  I decided to go out and sunbathe.
+SPEAKER_00 :  He hung up when you came, though...
+SPEAKER_00 :  I just bought it. I lost track of time.
+SPEAKER_00 :  My meal...
+SPEAKER_01 :  You're lost in thought, huh?
+SPEAKER_00 :  I swear, it is.
+SPEAKER_01 :  You got messed up while sunbathing, right?
+SPEAKER_00 :  Hey man, when you see such a beauty, you get vitamin D and such, you know these things.
+SPEAKER_01 :  Vitamin D.
+SPEAKER_01 :  Child!
+SPEAKER_01 :  Sun, okay.
+SPEAKER_01 :  Very good.
+SPEAKER_00 :  Yes darling.
+SPEAKER_00 :  I mean, she's a girl, but she's not running away or anything.
+SPEAKER_01 :  Of course, I took your sin, didn't I?
+SPEAKER_01 :  TRUE!
+SPEAKER_00 :  Of course my dear, I hope you are alright.
+SPEAKER_01 :  Of course
+SPEAKER_01 :  It is vitamin D, after all.
+SPEAKER_00 :  What are you doing?
+SPEAKER_01 :  I'm going to sunbathe too.
+SPEAKER_01 :  I need vitamins too. After all, every time you say sun... What are you doing? It's not coming out! Stop, stop, stop!
+SPEAKER_00 :  What are you doing? Wait, wait, wait. Wait a minute. Wait a minute, I won't lose my sun.
+SPEAKER_01 :  Wait! Wait a minute! Wait a minute, I don't want to miss the sun! Part! For God's sake! God!
+SPEAKER_00 :  Girl, stop, oh my God, okay, are you crazy? Burak, don't touch me, take your hand away. Don't yell, okay, go inside.
+SPEAKER_01 :  Burak, don't touch. Don't touch, take your hand away.
+SPEAKER_01 :  Okay, take your hand away.
+SPEAKER_01 :  Okay, stop it, don't touch it! I didn't say anything!
+SPEAKER_00 :  Don't touch! I'll pass, it's done! Oh my God!
+SPEAKER_01 :  Don't touch! Don't touch me!
+SPEAKER_00 :  Does he scream?
+SPEAKER_00 :  Oh, how long!
+SPEAKER_00 :  Its?
+SPEAKER_01 :  The more you wait, the more you will regret it.
+SPEAKER_00 :  What democracy? What regret?
+SPEAKER_01 :  Is this what you did today...
+SPEAKER_00 :  Yes, what's wrong with what I do.
+SPEAKER_01 :  What's wrong?
+SPEAKER_01 :  Well, you ran away!
+SPEAKER_01 :  You left me there like that in the court.
+SPEAKER_00 :  If I came, you would leave me.
+SPEAKER_01 :  Didn't you deserve it?
+SPEAKER_01 :  You deserved it all the way, didn't you?
+SPEAKER_00 :  Oh no, no, no. Don't touch, don't touch, don't touch!
+SPEAKER_01 :  Don't touch, don't touch, don't touch.
+SPEAKER_00 :  Lassi, all of me.
+SPEAKER_00 :  You are so beautiful.
+SPEAKER_01 :  May God damn you.
+SPEAKER_01 :  King
+SPEAKER_00 :  Omae de alıydı daiyo bu ne?
+SPEAKER_00 :  Hmm.
+SPEAKER_00 :  KFOGA
+SPEAKER_00 :  There was no principle.
+SPEAKER_00 :  How to make a şişte?
+SPEAKER_00 :  A lot
+SPEAKER_00 :  Thank you for watching.
+SPEAKER_00 :  Many pages.
+SPEAKER_00 :  But I don't have children either.
+SPEAKER_00 :  King?
+SPEAKER_00 :  Mada might grow from now on
+SPEAKER_01 :  Thank you for watching.
+SPEAKER_00 :  Then what?
+SPEAKER_01 :  Ikumoza too... I, ... I, ...
+SPEAKER_00 :  Mozey, doctor.
+SPEAKER_01 :  It was something from Mongolia.
+SPEAKER_01 :  Hey, what's not a coincidence?
+SPEAKER_01 :  Olu強e Saitama氏
+SPEAKER_01 :  You are going to
+SPEAKER_01 :  something this powerful.
+SPEAKER_01 :  Hmm?
+SPEAKER_01 :  I was very strong.
+SPEAKER_01 :  What are we talking about, principles?
+SPEAKER_01 :  Thank you for watching.
+SPEAKER_01 :  Nothing. But what is this, something so powerful?
+SPEAKER_01 :  King
+SPEAKER_01 :  There is nothing to understand.
+SPEAKER_01 :  Thank you for watching.
+SPEAKER_01 :  Ikura above one up with ... with an up with an up with an up with an up with an up with an up with an up with an up with an up with a y
+SPEAKER_01 :  Thank you for watching.
+SPEAKER_01 :  Subtitle MK
+SPEAKER_01 :  Hİーロー that's it.
+SPEAKER_01 :  Saikta Mas...
+SPEAKER_00 :  Oduk na no?
+SPEAKER_00 :  There is a ballroom dance class in Kamata, Z City, so why not try it?
+SPEAKER_00 :  Hey? Nende?
+SPEAKER_01 :  Next.
+SPEAKER_01 :  No, that's not what I mean.
+SPEAKER_01 :  What was it?
+SPEAKER_01 :  Even if you ask me why.
+SPEAKER_01 :  Anyway.
+SPEAKER_01 : I haven't had that much free time recently
+SPEAKER_01 :  Okay, let's get up and do something to get you going.
+SPEAKER_01 :  trip?
+SPEAKER_01 :  Hmm.
+SPEAKER_01 :  There is no one specifically to go to.
+SPEAKER_01 :  It's raining, it's raining.
+SPEAKER_01 :  What's this?
+SPEAKER_00 :  Thank you for watching.
+SPEAKER_00 :  WILL I SEE YOU TONIGHT?
+SPEAKER_00 :  Good skate, Saitama C
+SPEAKER_00 :  Life is a journey without destination.
+SPEAKER_00 :  What is this a new one for?
+SPEAKER_00 :  Omae, what did you do to make it work?
+SPEAKER_00 :  Saitama and
+SPEAKER_00 :  Red
+SPEAKER_00 :  HİRO TOŞE TE SİZMU MİCHİT
+SPEAKER_00 :  This is how easy it is to do something so easily.
+SPEAKER_00 :  Omae da te, hiyot ni kattaれるほど hiyaro'yı yattı nai kuse ni
+SPEAKER_00 :  There is something for you to watch.
+SPEAKER_00 :  Thank you for watching.
+SPEAKER_00 :  Thank you for watching.
+SPEAKER_00 :  Subtitle MK
+SPEAKER_00 :  Your hero has something. What is it?
+SPEAKER_00 :  Thank you for watching.
+SPEAKER_00 :  Thank you for watching.
+SPEAKER_00 :  It's a Tâşka It's a Tâşka
+SPEAKER_00 :  Thank you for watching.
+SPEAKER_00 :  HIITE HIROI KÖYÜRÖYÜKPRODUCT ...
+SPEAKER_00 :  Dato suru to?
+SPEAKER_00 :  ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...
+SPEAKER_01 :  King
+SPEAKER_00 :  Omae also took it daiyoğdu na no ka?
+SPEAKER_00 :  Hmm.
+SPEAKER_00 :  It seems that K-4 was released.
+SPEAKER_00 :  After the first...
+SPEAKER_00 :  Did you do it?
+SPEAKER_00 :  A lot
+SPEAKER_00 :  Thank you for watching.
+SPEAKER_00 :  That's it.
+SPEAKER_00 :  But I am for my children, but I am not there either.
+SPEAKER_00 :  King
+SPEAKER_00 :  Mada might grow from now on
+SPEAKER_01 :  Thank you for watching.
+SPEAKER_00 :  Then what?
+SPEAKER_01 :  Ikumoza too... I, ... I, ...
+SPEAKER_00 :  Mozey, doctor.
+SPEAKER_01 :  It was something from Mongol.
+SPEAKER_01 :  Hey, what's not a coincidence?
+SPEAKER_01 :  Be strong, Saitama.
+SPEAKER_01 :  You are going to
+SPEAKER_01 :  There is nothing this powerful.
+SPEAKER_01 :  Uh?
+SPEAKER_01 :  I was very strong.
+SPEAKER_01 :  Thank you for watching.
+SPEAKER_01 :  Thank you for watching.
+SPEAKER_01 :  Nothing. But what is this, something so powerful?
+SPEAKER_01 :  King
+SPEAKER_01 :  To this
+SPEAKER_01 :  Thank you for watching.
+SPEAKER_01 :  Ikura up there something from ... something from ...
+SPEAKER_01 :  Thank you for watching.
+SPEAKER_01 :  Subtitle MK
+SPEAKER_01 :  Hurroler is just that.
+SPEAKER_01 :  Thank you for watching.
+SPEAKER_00 :  Taitamashi, kodok na?
+SPEAKER_00 :  There's a ballroom dance class in Kamie, Z City, so why don't you try it?
+SPEAKER_00 :  Hey? Nende?
+SPEAKER_01 :  Next.
+SPEAKER_01 :  No, that's not what I mean.
+SPEAKER_01 :  What was it?
+SPEAKER_01 :  Even if you ask me why.
+SPEAKER_01 :  Anyway.
+SPEAKER_01 : I haven't had that much free time recently
+SPEAKER_01 :  Okay, let's get up and do something to get you going.
+SPEAKER_01 :  trip?
+SPEAKER_01 :  Hmm.
+SPEAKER_01 :  I also came from nowhere to somewhere.
+SPEAKER_01 :  Throw away.
+SPEAKER_00 :  Throw away.
+SPEAKER_00 :  To do something called ''Taykutsu'' too, To do something called ''Taykutsu'' too,
+SPEAKER_00 :  WILL I SEE YOU TODAY?
+SPEAKER_00 :  Good skate, Saitama C
+SPEAKER_00 :  Life is a journey without destination.
+SPEAKER_00 :  What is this a new one for?
+SPEAKER_00 :  Omae, what did you do to make it work?
+SPEAKER_00 :  Saitama and
+SPEAKER_00 :  Red
+SPEAKER_00 :  HİRO TOŞE TE SİZMU MİCHİT
+SPEAKER_00 :  This is how easy it is to do something so easily.
+SPEAKER_00 :  Omae da te, hiyotu katıreru so hiyaro'u yate not kuse ni
+SPEAKER_00 :  There is something for you to watch.
+SPEAKER_00 :  Thank you for watching.
+SPEAKER_00 :  Thank you for watching.
+SPEAKER_00 :  Hİーロー has a meaning. What is it?
+SPEAKER_00 :  Thank you for watching.
+SPEAKER_00 :  Thank you for watching.
+SPEAKER_00 :  It's a Tâşka It's a Tâşka
+SPEAKER_00 :  Thank you for watching.
+SPEAKER_00 :  HIITE HIROI KÖYÜRÖYÜKPRODUCT ...
+SPEAKER_00 :  Dato suru to?
+SPEAKER_00 :  ...
+SPEAKER_00 :  What's this?
+SPEAKER_01 :  King?
+SPEAKER_00 :  Subtitle MK
+SPEAKER_00 :  Thank you for watching.
+SPEAKER_00 :  We are walking
+SPEAKER_00 :  Thank you for watching.
+SPEAKER_00 :  Thank you for watching.
+SPEAKER_00 :  There is no such thing as a primitive.
+SPEAKER_00 :  Inspired
+SPEAKER_00 :  It is also written into manga.
+SPEAKER_01 :  ''Segoi na omae.''
+SPEAKER_01 :  Thank you for watching.
+SPEAKER_01 :  Something for you to watch.
+SPEAKER_01 :  There was nothing principled about it.
+SPEAKER_01 :  Since you said that, I will also go and go? Well, now let's do something very very twice. Let's do something for a hundred.
+SPEAKER_01 :  Möke sasete aigiryo.
+SPEAKER_01 :  After the principle, we must intervene. After the principle, we still
+SPEAKER_01 :  I, with me
+SPEAKER_01 :  Sokka.
+SPEAKER_00 :  Subtitle MK
+SPEAKER_01 :  Vakal.
+SPEAKER_01 :  Subtitle MK
+SPEAKER_00 :  In HANDE, I, I don't have one more use. Or! Now I'll make one!
+SPEAKER_01 :  Subtitle MK
+SPEAKER_01 : King
+SPEAKER_00 : Is it okay for you to go out?
+SPEAKER_00 : Yeah
+SPEAKER_00 : It seems there was a warning
+SPEAKER_00 : Because there was no sound at all
+SPEAKER_00 : What's wrong? You look gloomy
+SPEAKER_00 : a little bit
+SPEAKER_00 : I have something on my mind.
+SPEAKER_00 : Right there.
+SPEAKER_00 : But you're still young, so don't give up hope
+SPEAKER_00 : King
+SPEAKER_00 : It may still emerge in the future
+SPEAKER_01 : thank you very much.
+SPEAKER_00 : And
+SPEAKER_01 : Wait, I'm not talking about that at all.
+SPEAKER_00 : Wait a minute
+SPEAKER_01 : It's a more vague concern
+SPEAKER_01 : That doesn't seem like Wow
+SPEAKER_01 : That strong Saitama
+SPEAKER_01 : I already
+SPEAKER_01 : It seems I can't get any stronger
+SPEAKER_01 : yeah?
+SPEAKER_01 : I've become too strong
+SPEAKER_01 : No matter who I fight, I don't feel anything
+SPEAKER_01 : Not even helpful
+SPEAKER_01 : There's nothing I can absorb from others, but isn't it amazing that I've reached such heights of strength?
+SPEAKER_01 : King
+SPEAKER_01 : That means there is no room for growth.
+SPEAKER_01 : It means that you can no longer enjoy your own growth.
+SPEAKER_01 : No matter how many monsters you defeat,
+SPEAKER_01 : In my heart,
+SPEAKER_01 : It's so boring
+SPEAKER_01 : I never knew being a hero could be so lonely
+SPEAKER_01 : that's right.
+SPEAKER_00 : Is Saitama City lonely?
+SPEAKER_00 : Well, there's a ballroom dance studio in front of Z City Station, so why don't you try that?
+SPEAKER_00 : Huh? Why?
+SPEAKER_01 : If you're lonely, make some friends
+SPEAKER_01 : No, that's not what I mean.
+SPEAKER_01 : why?
+SPEAKER_01 : Even if you ask me why.
+SPEAKER_01 : I'm not interested
+SPEAKER_01 : I haven't had that much free time recently
+SPEAKER_01 : Well, once things have settled down, why not go on a trip to change your mood?
+SPEAKER_01 : trip?
+SPEAKER_01 : Yeah
+SPEAKER_01 : There's no particular place I want to go
+SPEAKER_01 : spear
+SPEAKER_00 : Do it
+SPEAKER_00 : They say they're bored and don't take any action, but despite wanting excitement, they don't take on any challenges.
+SPEAKER_00 : There was a time like that for me too
+SPEAKER_00 : Listen, Saitama C
+SPEAKER_00 : Life is a journey without a destination
+SPEAKER_00 : To see new scenery, you have to carve out your own path
+SPEAKER_00 : Have you ever traveled?
+SPEAKER_00 : Saitama City
+SPEAKER_00 : I think people mistakenly believe that they have reached their destination just by becoming stronger.
+SPEAKER_00 : The path to becoming a hero
+SPEAKER_00 : I don't think it's that easy to reach that goal.
+SPEAKER_00 : Even you're not a hero enough to talk about it to others.
+SPEAKER_00 : It's inherently wrong to seek fulfillment in battle.
+SPEAKER_00 : Be courageous and strong
+SPEAKER_00 : Only by acting for someone else
+SPEAKER_00 : Isn't there a reason for heroes to exist? This guy is right.
+SPEAKER_00 : In that respect, Saitama
+SPEAKER_00 : I'm still not used to being the best hero.
+SPEAKER_00 : Certainly, that is
+SPEAKER_00 : The challenge of pursuing the ideal
+SPEAKER_00 : In the end, I think he still has a lot of room to grow as a hero.
+SPEAKER_00 : If that's the case,
+SPEAKER_00 : I've already grown up,
+SPEAKER_00 : Don't you think that's a shallow and arrogant statement?
+SPEAKER_01 : Kin
+SPEAKER_01 : Stationery
+SPEAKER_00 : yes
+SPEAKER_00 : What does it take to be the best hero?
+SPEAKER_00 : Unwavering justice and fighting power
+SPEAKER_00 : Courage to face difficulties
+SPEAKER_00 : Until I find the answer
+SPEAKER_00 : There's no time to be bored
+SPEAKER_00 : At least that's what I think
+SPEAKER_00 : That's what it said in the manga too
+SPEAKER_01 : You're amazing.
+SPEAKER_01 : The best hero
+SPEAKER_01 : Do you think about the ideal?
+SPEAKER_01 : It seems like it's going to be extra boring
+SPEAKER_01 : If you're that bored, why don't we play a game at home? No, I'm not in the mood for that right now. No matter what I do, it'll just be pointless. No, no, let's play since we're here. You want to lose sometimes, don't you?
+SPEAKER_01 : I'll let you lose haha
+SPEAKER_01 : There's no point in provoking me, because I won't feel any regret or anger even if I lose the game anyway.
+SPEAKER_01 : 'Cause I'm losing my emotions
+SPEAKER_01 : I see.
+SPEAKER_00 : thank you very much.
+SPEAKER_01 : Got it
+SPEAKER_00 : Well, as a handicap, I'll only be using one finger at a time, so I told you, this time I'll crush you
+SPEAKER_01 : thank you for your hard work
+SPEAKER_01 : yes
+SPEAKER_01 : That
+SPEAKER_01 : I believe in aliens
+SPEAKER_01 : Or was I kidnapped?
+SPEAKER_02 : I also believe in ghosts.
+SPEAKER_03 : yes.
+SPEAKER_03 : That
+SPEAKER_03 : I believe in aliens
+SPEAKER_03 : Or was kidnapped?
+SPEAKER_01 : I also believe in ghosts.
+SPEAKER_03 : please
+SPEAKER_01 : that's why
+SPEAKER_03 : What should I do from now on?
+SPEAKER_03 : What should we do?
+SPEAKER_03 : If you don't use your psychic powers to keep the curse in check, it will go out of control. Sorry, I lost my uniform, wallet, and smartphone.
+SPEAKER_00 : How can I break this curse?
+SPEAKER_03 : The only solution is to defeat Turbo Granny, she's the source of the curse.
+SPEAKER_00 : I see
+SPEAKER_02 : Well, I'll be off for a bit.
+SPEAKER_02 : yeah?
+SPEAKER_02 : from now?
+SPEAKER_00 :  I wonder where you are, Mesut again? Where are you?
+SPEAKER_01 :  That's Selin.
+SPEAKER_01 :  What's up?
+SPEAKER_01 :  Welcome.
+SPEAKER_00 :  Are you kidding me? What's wrong with you?
+SPEAKER_01 :  What's wrong with me?
+SPEAKER_01 :  Are you nervous?
+SPEAKER_00 :  I called you a thousand times, where are you?
+SPEAKER_01 :  I'm here. What happened?
+SPEAKER_00 :  Either his hand became blind.
+SPEAKER_00 :  We had a hearing today.
+SPEAKER_01 :  Oh, damn it! Was that today?
+SPEAKER_01 :  How did it go?
+SPEAKER_00 :  Is it going to be like this, Mesut?
+SPEAKER_00 :  "If you don't show up to the hearing, will we not leave like this? Are you going to run away from this like a child?"
+SPEAKER_01 :  No, why run away? It must be love!
+SPEAKER_01 :  The weather was fresh.
+SPEAKER_01 :  I decided to go out and sunbathe.
+SPEAKER_01 :  He hung up when you came, though...
+SPEAKER_01 :  I just bought it. I lost track of time.
+SPEAKER_01 :  Öğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğ ğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğ
+SPEAKER_01 :  I wonder where you are again, Mesut? Where are you?
+SPEAKER_00 :  Oh Selin.
+SPEAKER_00 :  What's up?
+SPEAKER_00 :  Welcome.
+SPEAKER_01 :  Are you kidding me? What's wrong with you?
+SPEAKER_00 :  What's wrong with me?
+SPEAKER_00 :  Are you nervous?
+SPEAKER_01 :  I called you a thousand times, where are you?
+SPEAKER_00 :  I'm here. What happened?
+SPEAKER_01 :  Either his hand became blind.
+SPEAKER_01 :  We had a hearing today.
+SPEAKER_00 :  Oh, damn it! Was that today?
+SPEAKER_00 :  How did it go?
+SPEAKER_01 :  Out.
+SPEAKER_00 :  Translation and Subtitling MK
+SPEAKER_01 :  "If you don't show up to the hearing, will we not leave like this? Are you going to run away from this like a child?"
+SPEAKER_00 :  No, why should she run away? It's love.
+SPEAKER_00 :  The weather was fresh.
+SPEAKER_00 :  I decided to go out and sunbathe.
+SPEAKER_00 :  He hung up when you came, though...
+SPEAKER_00 :  I was lost in thought. I lost track of time.
+SPEAKER_00 :  Öğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğ ğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğğ
+SPEAKER_00 :  I wonder where you are, Mesut again? Where are you?
+SPEAKER_01 :  Oh Selin.
+SPEAKER_01 :  What's up?
+SPEAKER_01 :  Welcome.
+SPEAKER_00 :  Are you kidding me? What's wrong with you?
+SPEAKER_01 :  What's wrong with me?
+SPEAKER_01 :  Are you nervous?
+SPEAKER_00 :  I called you a thousand times, where are you?
+SPEAKER_01 :  I'm here. What happened?
+SPEAKER_00 :  Either his hand became blind.
+SPEAKER_00 :  We had a hearing today.
+SPEAKER_01 :  Oh, damn it! Was that today?
+SPEAKER_01 :  How did it go?
+SPEAKER_00 :  Is it going to be like this, Mesut?
+SPEAKER_00 :  "If you don't show up to the hearing, will we not be separated like this? Are you going to run away from this like a child?"
+SPEAKER_01 :  No, why run away? It's love!
+SPEAKER_01 :  The weather was fresh.
+SPEAKER_01 :  I decided to go out and sunbathe.
+SPEAKER_01 :  He hung up when you came, though...
+SPEAKER_01 :  I just bought it. I lost track of time.
+SPEAKER_01 :  My meal...
+SPEAKER_00 :  You're lost in thought, huh?
+SPEAKER_01 :  I swear, it is.
+SPEAKER_00 :  You got messed up while sunbathing, right?
+SPEAKER_01 :  I mean, when you see such a beauty, you get vitamin D and such, you know these things.
+SPEAKER_00 :  Vitamin D.
+SPEAKER_00 :  Child!
+SPEAKER_00 :  Sun, okay.
+SPEAKER_00 :  Very good.
+SPEAKER_01 :  Yes darling.
+SPEAKER_01 :  I mean, she's a girl, but she's not running away or anything.
+SPEAKER_00 :  Of course, I took your sin, didn't I?
+SPEAKER_00 :  TRUE!
+SPEAKER_01 :  Of course my dear, I hope you are alright.
+SPEAKER_00 :  Of course.
+SPEAKER_00 :  It is vitamin D, after all.
+SPEAKER_01 :  What are you doing?
+SPEAKER_00 :  I'm going to sunbathe too.
+SPEAKER_00 :  I need vitamins too. After all, every time you say sun... What are you doing? It's not coming out. Wait, wait, wait.
+SPEAKER_01 :  What are you doing? It won't come out. Wait, wait, wait. Wait a minute. Wait a minute, I'm losing my sun.
+SPEAKER_00 :  Wait a minute! Wait a minute, I don't want to miss the sun! For God's sake!
+SPEAKER_01 :  Girl, stop, God. Okay, are you crazy? Stop touching me. Don't touch me, take your hand away. Don't yell, go inside. Okay, move.
+SPEAKER_00 :  Burak, don't touch, don't touch, take your hand away.
+SPEAKER_00 :  Okay, let go of your camera.
+SPEAKER_00 :  Okay, stop touching me! I didn't say anything!
+SPEAKER_01 :  Don't touch! I'm just passing by, okay? Oh my God!
+SPEAKER_00 :  Don't touch! Don't scream! Don't touch me!
+SPEAKER_01 :  Don't shout!
+SPEAKER_01 :  I'm dur!
+SPEAKER_01 :  Yes.
+SPEAKER_00 :  The more you wait, the more you will regret it.
+SPEAKER_01 :  Thank.
+SPEAKER_01 :  What democracy? What regret?
+SPEAKER_00 :  Is this what you did today...
+SPEAKER_01 :  Yes, what's wrong with what I do.
+SPEAKER_00 :  What's wrong?
+SPEAKER_00 :  Well, you ran away!
+SPEAKER_00 :  You left me there like that in the court.
+SPEAKER_01 :  If I came, you would leave me.
+SPEAKER_00 :  Didn't you deserve it?
+SPEAKER_00 :  You deserved it all the way, didn't you?
+SPEAKER_01 :  Oh no, no, no. No, no, nothing, no. Don't touch, don't touch! Nothing!
+SPEAKER_00 :  Don't touch, don't touch, don't touch.
+SPEAKER_01 :  Lassi, all of me.
+SPEAKER_01 :  You are so beautiful.
+SPEAKER_00 :  May God damn you.
+SPEAKER_01 : King
+SPEAKER_00 : Is it okay for you to go out?
+SPEAKER_00 : Yeah
+SPEAKER_00 : It seems there was a warning
+SPEAKER_00 : Because there was no sound at all.
+SPEAKER_00 : What's wrong? You look gloomy?
+SPEAKER_00 : a little bit
+SPEAKER_00 : I have something on my mind.
+SPEAKER_00 : Right there
+SPEAKER_00 : But you're still young, so don't give up hope
+SPEAKER_00 : King
+SPEAKER_00 : It may still emerge in the future
+SPEAKER_01 : thank you very much.
+SPEAKER_00 : And
+SPEAKER_01 : Wait, I'm not talking about that at all.
+SPEAKER_00 : Wait a minute
+SPEAKER_01 : It's a more vague concern
+SPEAKER_01 : That doesn't seem like Wow
+SPEAKER_01 : That strong Saitama
+SPEAKER_01 : I already
+SPEAKER_01 : It seems I can't get any stronger
+SPEAKER_01 : yeah?
+SPEAKER_01 : I've become too strong
+SPEAKER_01 : No matter who I fight, I don't feel anything
+SPEAKER_01 : Not even helpful
+SPEAKER_01 : There's nothing I can absorb from others, but isn't it amazing that I've reached such heights of strength?
+SPEAKER_01 : King
+SPEAKER_01 : That means there is no room for growth.
+SPEAKER_01 : It means that you can no longer enjoy your own growth.
+SPEAKER_01 : No matter how many monsters you defeat,
+SPEAKER_01 : In my heart,
+SPEAKER_01 : It's so boring
+SPEAKER_01 : I never knew being a hero could be so lonely
+SPEAKER_01 : that's right.
+SPEAKER_00 : Is Saitama City lonely?
+SPEAKER_00 : Well, there's a ballroom dance studio in front of Z City Station, so why don't you try that?
+SPEAKER_00 : Huh? Why?
+SPEAKER_01 : If you're lonely, make some friends
+SPEAKER_01 : No, that's not what I mean.
+SPEAKER_01 : why?
+SPEAKER_01 : Even if you ask me why.
+SPEAKER_01 : I'm not interested
+SPEAKER_01 : I haven't had that much free time recently
+SPEAKER_01 : Well, once things have settled down, why not go on a trip to change your mood?
+SPEAKER_01 : trip?
+SPEAKER_01 : Yeah
+SPEAKER_01 : There's no particular place I want to go
+SPEAKER_01 : spear
+SPEAKER_00 : Do it
+SPEAKER_00 : They say they're bored and don't take any action, but despite wanting excitement, they don't take on any challenges.
+SPEAKER_00 : There was a time like that for me too
+SPEAKER_00 : Listen, Saitama C
+SPEAKER_00 : Life is a journey without a destination
+SPEAKER_00 : To see new scenery, you have to carve out your own path
+SPEAKER_00 : Have you ever traveled?
+SPEAKER_00 : Saitama City
+SPEAKER_00 : I think people mistakenly believe that they have reached their destination just by becoming stronger.
+SPEAKER_00 : The path to becoming a hero
+SPEAKER_00 : I don't think it's that easy to reach that goal.
+SPEAKER_00 : Even you're not a hero enough to talk about it to others.
+SPEAKER_00 : It's inherently wrong to seek fulfillment in battle
+SPEAKER_00 : Be courageous and strong
+SPEAKER_00 : Only by acting for someone else
+SPEAKER_00 : Thank you for watching
+SPEAKER_00 : Isn't there a reason for heroes to exist? This guy is right.
+SPEAKER_00 : In that respect, Saitama
+SPEAKER_00 : I'm still not used to being the best hero.
+SPEAKER_00 : Certainly, that is
+SPEAKER_00 : The challenge of pursuing the ideal
+SPEAKER_00 : In the end, I think he still has a lot of room to grow as a hero.
+SPEAKER_00 : If that's the case,
+SPEAKER_00 : I've already grown up,
+SPEAKER_00 : Don't you think that's a shallow and arrogant statement?
+SPEAKER_01 : King
+SPEAKER_00 : Thank you for watching.
+SPEAKER_00 : yes
+SPEAKER_00 : What does it take to be the best hero?
+SPEAKER_00 : Unwavering justice and fighting power
+SPEAKER_00 : Courage to face difficulties
+SPEAKER_00 : Until I find the answer
+SPEAKER_00 : There's no time to be bored
+SPEAKER_00 : At least that's what I think
+SPEAKER_00 : That's what it said in the manga too
+SPEAKER_01 : You're amazing.
+SPEAKER_01 : The best hero
+SPEAKER_01 : Do you think about the ideal?
+SPEAKER_01 : It seems like it's going to be extra boring
+SPEAKER_01 : If you're that bored, why don't we play a game at home? No, I'm not in the mood for that right now. No matter what I do, it'll just be pointless. No, no, let's play since we're here. You want to lose sometimes, don't you?
+SPEAKER_01 : I'll let you lose haha
+SPEAKER_01 : There's no point in provoking me, because I won't feel any regret or anger even if I lose the game anyway.
+SPEAKER_01 : 'Cause I'm losing my emotions
+SPEAKER_01 : I see.
+SPEAKER_00 : thank you very much.
+SPEAKER_01 : Understood
+SPEAKER_00 : Well, as a handicap, I'll only be using one finger at a time, so I told you, this time I'll crush you
+SPEAKER_01 : thank you for your hard work
+SPEAKER_01 : King
+SPEAKER_00 : Is it okay for you to go out?
+SPEAKER_00 : Yeah
+SPEAKER_00 : It seems there was a warning
+SPEAKER_00 : Because there was no sound at all
+SPEAKER_00 : What's wrong? You look gloomy?
+SPEAKER_00 : a little bit
+SPEAKER_00 : I have something on my mind.
+SPEAKER_00 : Right there
+SPEAKER_00 : But you're still young, so don't give up hope
+SPEAKER_00 : King
+SPEAKER_00 : It may still emerge in the future
+SPEAKER_01 : thank you very much.
+SPEAKER_00 : And
+SPEAKER_01 : Wait, I'm not talking about that at all.
+SPEAKER_00 : Wait a minute
+SPEAKER_01 : It's a more vague concern
+SPEAKER_01 : Wow, that's not like you
+SPEAKER_01 : That strong Saitama
+SPEAKER_01 : I already
+SPEAKER_01 : It seems I can't get any stronger
+SPEAKER_01 : yeah?
+SPEAKER_01 : I've become too strong
+SPEAKER_01 : No matter who I fight, I don't feel anything
+SPEAKER_01 : Not even helpful
+SPEAKER_01 : There's nothing I can absorb from others, but isn't it amazing that I've reached such heights of strength?
+SPEAKER_01 : King
+SPEAKER_01 : That means there is no room for growth.
+SPEAKER_01 : It means that you can no longer enjoy your own growth.
+SPEAKER_01 : No matter how many monsters you defeat,
+SPEAKER_01 : In my heart,
+SPEAKER_01 : It's so boring
+SPEAKER_01 : I never knew being a hero could be so lonely
+SPEAKER_01 : that's right.
+SPEAKER_00 : Is Saitama City lonely?
+SPEAKER_00 : Well, there's a ballroom dance studio in front of Z City Station, so why don't you try that?
+SPEAKER_00 : Huh? Why?
+SPEAKER_01 : If you're lonely, make some friends
+SPEAKER_01 : No, that's not what I mean.
+SPEAKER_01 : why?
+SPEAKER_01 : Even if you ask me why.
+SPEAKER_01 : I'm not interested
+SPEAKER_01 : I haven't had that much free time recently
+SPEAKER_01 : Well, once things have settled down, why not go on a trip to change your mood?
+SPEAKER_01 : trip?
+SPEAKER_01 : Yeah
+SPEAKER_01 : There's no particular place I want to go
+SPEAKER_01 : spear
+SPEAKER_00 : Do it
+SPEAKER_00 : They say they're bored and don't take any action, but despite wanting excitement, they don't take on any challenges.
+SPEAKER_00 : There was a time like that for me too
+SPEAKER_00 : Listen, Saitama C
+SPEAKER_00 : Life is a journey without a destination
+SPEAKER_00 : To see new scenery, you have to carve out your own path
+SPEAKER_00 : Have you ever traveled?
+SPEAKER_00 : Saitama City
+SPEAKER_00 : I think people mistakenly believe that they have reached their destination just by becoming stronger.
+SPEAKER_00 : The path to becoming a hero
+SPEAKER_00 : I don't think it's that easy to reach that goal.
+SPEAKER_00 : Even you're not a hero enough to talk about it to others.
+SPEAKER_00 : It's inherently wrong to seek fulfillment in battle.
+SPEAKER_00 : Be courageous and strong
+SPEAKER_00 : Only by acting for someone else
+SPEAKER_00 : Thank you for watching
+SPEAKER_00 : Isn't there a reason for heroes to exist? This guy is right.
+SPEAKER_00 : In that respect, Saitama
+SPEAKER_00 : I'm still not used to being the best hero.
+SPEAKER_00 : Certainly, that is
+SPEAKER_00 : The challenge of pursuing the ideal
+SPEAKER_00 : In the end, I think he still has a lot of room to grow as a hero.
+SPEAKER_00 : If that's the case,
+SPEAKER_00 : I've already grown up,
+SPEAKER_00 : Don't you think that's a shallow and arrogant statement?
+SPEAKER_01 : King
+SPEAKER_00 : yes
+SPEAKER_00 : What does it take to be the best hero?
+SPEAKER_00 : Unwavering justice and fighting power
+SPEAKER_00 : Courage to face difficulties
+SPEAKER_00 : Until I find the answer
+SPEAKER_00 : There's no time to be bored
+SPEAKER_00 : At least that's what I think
+SPEAKER_00 : That's what it said in the manga too
+SPEAKER_01 : You're amazing.
+SPEAKER_01 : The best hero
+SPEAKER_01 : Do you think about the ideal?
+SPEAKER_01 : It seems like it's going to be extra boring
+SPEAKER_01 : If you're that bored, why don't we play a game at home? No, I'm not in the mood for that right now. No matter what I do, it'll just be pointless. No, no, let's play since we're here. You want to lose sometimes, don't you?
+SPEAKER_01 : I'll let you lose haha
+SPEAKER_01 : There's no point in provoking me, because I won't feel any regret or anger even if I lose the game anyway.
+SPEAKER_01 : 'Cause I'm losing my emotions
+SPEAKER_01 : I see.
+SPEAKER_00 : thank you very much.
+SPEAKER_01 : Got it
+SPEAKER_00 : Well, as a handicap, I only use one finger at a time.
+SPEAKER_00 : I told you! This time I'll crush you!
+SPEAKER_01 : thank you for your hard work

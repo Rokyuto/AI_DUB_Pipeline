@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "ai-dub-pipeline",
+  "private_key_id": "e0de16a1501b5b32262250c8f0b405c3119b6cf2",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCx+F7xc2owgM+5\nfto/ZpeJD5OGCOLl8X4/PkEpi5PMAzfo1D6cSXVVG7ix0hU8yywF1mTMj68OQrxo\nKJvOLyblABO7OsKUL2qb8eiwh6wT54GCEkhm89fz9HdiXuBR4XowbnGO2syjcG3f\nFNFI9zeyDep23rDnGM6M8qFuGj3c1jkxCSY0g2/4QHmBm7qM26Ak1A98FUuqbWcZ\nit8ISXsLZumo7WAmv5nAAaWCKnjw1MczhzaYJhFkyHEpxHhHK6dKkkHUT9HwMTIt\nCbPgyNjcYbmCFHU/8IPr06rQxNk0T8tj+AyXn/7wm1BusnleCiemck3U08oKVk/i\n8l3HcDqxAgMBAAECggEABwSId+RpcEqwBjxAjmX0/UBaPJuOmOseI4/IoYMBu7Z3\nxqxR4LdL02SRsp9aW4iWbo9+74sN59XNWJ0bUbTNx5Nqc8RUJmQ9Q7N1Dbr319wV\n4QNoC/k7D4FZEM21cj0eJJlCTJQHpD07c+O+Ae7PqSt/zpqm5qH1iRzLLUyHGnVe\nOyYWiGlX1Nix7lmdi+ckA/6s1vXy95r+NBHtQPlVIQFGemKBOkGFGQt4IuannU9T\nIVYv03SkBHisNVJBXsM+OIsJEXiYM/5w4TgxEakfGx1uEMHxKi5nA0fjYs3jIK7t\nqCVTOfRGaSBtJxQ9kJwIVa/3uaL+9gKBTIs2YmAA0QKBgQDZ3LUbui3XD+VfPfEz\n0qhYZmIpFKOBo8zJlrjdFVZxKj2/O311X75PAQ9yUflsl2Wjlp+rQuEzrH2Kv9Qg\nUu32X9KX3vvWyFga4pfkHFpebUFrO2sxSQ75bM369SizD50Hfy8/tybD1wZRwzle\nyolo3vTvLrxZxTQh7uycvOCliQKBgQDRH/FO2u6GPZItmgS7bSL3yatlnEo+9nWk\nN1jlwEVS52+ZqGfCFjR/HklILWnuzsdVrC2W6MATn4IiRbxEiUSaLcNkd0fg2JWe\nJbXc9Qb1DIgUZ8vrg9B1WmdrYx+7/ej+FcWq8gHf/2vOmYEDtTLwFxSe55lSzHR+\nb5nItbnJ6QKBgFbc6tDdUH2Y9ukcd1kkOr7UQ3sBoZeEyZfuolJzuX1xTCE9BO6R\nd/1j/Nal3H7xdjLdUVglWEkUExIJHfitV/eNiRfIbjzasFY31ju7GkTf5t9sV3bV\nHEVSnmXa7ZlHNmLQ0PPkgG5BA2ICJpOmyVao3pum1K4uNHT7IBf2LtORAoGAEzWf\n8OJjbqlROCchsCXCRIid2eOVXls9SyxaWiBjPc5MjgzOGyH3CIY7rQme5XTREqmS\nNn6CxkqspYFKXfFN/+ucOypJy/mZJMHKBtXrIa9ZAKbYMHYXO/Bl95NPYvFb6ZsO\nYTmBupW3zW6ET1bhqvQzzLTxfI2TVdnignFO86ECgYEA2TR73YwVTgU3UNN4qoNG\nLuNGUuFCrSYNdXJ6eS7ahkfmC4ltFRSjEs8glCkDqf5YyocqPUGAIBb7q5CYqg4L\n3LDdJy9xDLQeQXHm46G+BdQvKid1SFi2o0+fAZsmnZCYlQdxDs/hpeVnyXWBg6P5\nvWpG/+lizepCgboC89/SI+E=\n-----END PRIVATE KEY-----\n",
+  "client_email": "ai-dub-pipeline-speech-transla@ai-dub-pipeline.iam.gserviceaccount.com",
+  "client_id": "115541967425057386689",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/ai-dub-pipeline-speech-transla%40ai-dub-pipeline.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
