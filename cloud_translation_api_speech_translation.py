@@ -3,7 +3,7 @@ import os
 import html
 
 # Set the path to your downloaded service account key
-os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = "ai-dub-pipeline-e0de16a1501b.json"
+os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = "google_cloud_service_credential_key.json"
 
 translate_client = translate.Client()
 
